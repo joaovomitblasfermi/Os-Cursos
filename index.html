@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Plisno - Sistema de Cursos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bubbles-container" id="bubbles"></div>
+
+    <header>
+        <div class="logo-aero">
+            <div class="logo-sphere"></div>
+            <h1 id="nome-escola">Escola Plisno</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="pagina-lista" class="section-container active">
+            <div class="glass-panel main-panel">
+                <div class="titulo-sessao">Catálogo de Cursos</div>
+                
+                <div class="categoria-bloco">
+                    <h2 class="categoria-titulo">Cursos de Idiomas</h2>
+                    <div class="grid-cursos">
+                        <button class="btn-curso" onclick="navegarParaCurso('Inglês')">Inglês</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Espanhol')">Espanhol</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Mandarim')">Mandarim</button>
+                    </div>
+                </div>
+
+                <div class="categoria-bloco">
+                    <h2 class="categoria-titulo">Cursos Acadêmicos</h2>
+                    <div class="grid-cursos">
+                        <button class="btn-curso" onclick="navegarParaCurso('Geografia')">Geografia</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Física')">Física</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Matemática')">Matemática</button>
+                    </div>
+                </div>
+
+                <div class="categoria-bloco">
+                    <h2 class="categoria-titulo">Cursos Criativos e Técnicos</h2>
+                    <div class="grid-cursos">
+                        <button class="btn-curso" onclick="navegarParaCurso('Gastronomia')">Gastronomia</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Moda')">Moda</button>
+                        <button class="btn-curso" onclick="navegarParaCurso('Desenho')">Desenho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pagina-detalhes" class="section-container">
+            <div class="glass-panel details-panel">
+                <div class="info-box gloss-inner">
+                    <h3>Explicação do curso</h3>
+                    <p id="detalhe-explicacao"></p>
+                </div>
+                <div class="info-box gloss-inner small">
+                    <h3>Horários e Preço</h3>
+                    <p id="detalhe-preco"></p>
+                </div>
+                <button class="btn-voltar" onclick="voltarParaLista()">Voltar aos Cursos</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-aero"></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
